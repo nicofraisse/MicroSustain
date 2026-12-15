@@ -19,8 +19,8 @@ from capstone import CS_ARCH_ARM, CS_MODE_MCLASS, CS_MODE_THUMB, Cs
 from simulator import run_tests
 
 WARNING = (
-    "EXPERIMENTAL. Installing this firmware could permanently disable your keyboard. "
-    "Use at your own risk. No warranty. See the disclaimer in firmware/README.md."
+    "Experimental firmware. Installing it could permanently disable your keyboard. "
+    "Recovery is not guaranteed. Use it entirely at your own risk."
 )
 DEFAULT_STOCK = Path(
     "/Library/Arturia/MIDI Control Center/Firmware/microlab-3_Firmware_Update_1.0.4.0.mcl3"

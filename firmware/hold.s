@@ -1,4 +1,6 @@
-/* MicroLab mk3 firmware 1.0.4. Experimental. Installing modified firmware can permanently disable the keyboard.
+/* MicroLab mk3 firmware 1.0.4.
+   Experimental firmware. Installing it could permanently disable your keyboard.
+   Recovery is not guaranteed. Use it entirely at your own risk.
    Labels are relative to the application LED driver. The gaps between
    modified regions are placeholders, not application bytes. */
 .syntax unified

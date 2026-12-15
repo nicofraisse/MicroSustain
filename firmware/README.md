@@ -1,9 +1,6 @@
 # HoldLab for MicroLab mk3
 
-> [!WARNING]
-> **Experimental, unofficial firmware. Installing it could permanently disable your keyboard.** Recovery is not guaranteed. Use it entirely at your own risk.
->
-> This project is provided as is, without warranty. To the fullest extent permitted by law, the authors and contributors accept no responsibility for hardware damage, lost settings or data, repair costs, or other losses arising from its use.
+**Experimental firmware. Installing it could permanently disable your keyboard.** Recovery is not guaranteed. Use it entirely at your own risk.
 
 HoldLab turns the physical **Hold** button into a momentary sustain pedal. It targets one specific build of **Arturia MicroLab mk3 firmware 1.0.4**. It is an independent project with no affiliation with Arturia.
 

@@ -1,9 +1,6 @@
 # MicroSustain
 
-> [!WARNING]
-> **Experimental, unofficial firmware. Installing it could permanently disable your keyboard.** Recovery is not guaranteed. Use it entirely at your own risk.
->
-> This project is provided as is, without warranty. To the fullest extent permitted by law, the authors and contributors accept no responsibility for hardware damage, lost settings or data, repair costs, or other losses arising from its use.
+**Experimental firmware. Installing it could permanently disable your keyboard.** Recovery is not guaranteed. Use it entirely at your own risk.
 
 **For the physical Hold button**, see [HoldLab for MicroLab mk3](firmware/). The experimental patch sends sustain on press and stops it on release, with the Hold LED dark during play. It replaces Shift + Hold chord programming. Only one specific 1.0.4 build is supported. The repository includes the patch source, offline builder and tests. You supply the original Arturia firmware.
 
