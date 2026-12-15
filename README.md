@@ -1,8 +1,10 @@
 # MicroSustain
 
+## Hold button firmware for Arturia MicroLab mk3 only
+
 **Experimental firmware. Installing it could permanently disable your keyboard.** Recovery is not guaranteed. Use it entirely at your own risk.
 
-**For the physical Hold button**, see [HoldLab for MicroLab mk3](firmware/). The experimental patch sends sustain on press and stops it on release, with the Hold LED dark during play. It replaces Shift + Hold chord programming. Only one specific 1.0.4 build is supported. The repository includes the patch source, offline builder and tests. You supply the original Arturia firmware.
+[HoldLab](firmware/) turns the physical Hold button into a momentary sustain pedal and keeps its LED dark during play. It replaces Shift + Hold chord programming. The patch requires [one exact build of Arturia’s stock 1.0.4 firmware](firmware/#reproduce-the-build-offline). The repository includes the patch source, offline builder and tests.
 
 ## macOS app
 

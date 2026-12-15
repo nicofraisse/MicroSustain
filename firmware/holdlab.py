@@ -18,6 +18,7 @@ from capstone import CS_ARCH_ARM, CS_MODE_MCLASS, CS_MODE_THUMB, Cs
 
 from simulator import run_tests
 
+COMPATIBILITY = "Arturia MicroLab mk3 only. Requires the exact supported 1.0.4 firmware package."
 WARNING = (
     "Experimental firmware. Installing it could permanently disable your keyboard. "
     "Recovery is not guaranteed. Use it entirely at your own risk."
@@ -186,7 +187,7 @@ def build(official):
 
 
 def main():
-    parser = argparse.ArgumentParser(description=WARNING)
+    parser = argparse.ArgumentParser(description=COMPATIBILITY, epilog=WARNING)
     parser.add_argument(
         "--stock",
         type=Path,
@@ -199,6 +200,7 @@ def main():
         help="Write the verified package to firmware/build after the simulation passes",
     )
     args = parser.parse_args()
+    print(COMPATIBILITY, file=sys.stderr)
     print(WARNING, file=sys.stderr)
     try:
         if args.stock.stat().st_size != 91061:

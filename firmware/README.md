@@ -1,4 +1,4 @@
-# HoldLab for MicroLab mk3
+# HoldLab firmware for Arturia MicroLab mk3 only
 
 **Experimental firmware. Installing it could permanently disable your keyboard.** Recovery is not guaranteed. Use it entirely at your own risk.
 
@@ -14,7 +14,7 @@ The Hold LED stays dark during normal operation. Startup and bootloader lights a
 
 ## Before you consider installing
 
-- **Only the exact stock package below is supported.** Other models, hardware revisions and firmware builds may behave differently. Both the original and modified files report version 1.0.4.
+- **Use this patch only with the MicroLab mk3 and the exact stock 1.0.4 package listed below.** The original MicroLab and all other models are unsupported. Both the original and modified files report version 1.0.4.
 - **Keep the unmodified package separately.** An official firmware update may remove the modification. Review [Arturia’s update and recovery instructions](https://support.arturia.com/hc/en-us/articles/4405748009362-MIDI-Control-Center-MCC-Firmware-Update) before deciding whether to proceed. That page describes the vendor’s procedure for its own firmware.
 - **Testing is limited.** On one unit, pressing and releasing Hold produced the expected CC64 pair, notes sustained until release and the LED stayed dark. Recovery mode was accessible before installation. A full restore, simultaneous use of an external pedal and long-term stability remain untested.
 - If you prefer to keep the factory firmware, the [macOS app](../README.md#macos-app) can map a key or the pitch strip instead.
