@@ -1,3 +1,22 @@
 build/
 .DS_Store
 *.log
+
+# Keep firmware, captures, local settings and build artifacts off GitHub.
+*.mcl3
+*.bin
+*.syx
+*.mid
+*.midi
+*.pcap*
+*.zip
+*.o
+*.elf
+*.dylib
+*.app/
+.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
